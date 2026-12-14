@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZIP To APK BUILD</string>
+    <string name="splash_tagline">محارب • بناء تطبيقات أندرويد عبر GitHub Actions</string>
+    
+    <!-- Home -->
+    <string name="home_title">مشاريعي</string>
+    <string name="home_empty_title">لا توجد مشاريع بعد</string>
+    <string name="home_empty_subtitle">ارفع ملف ZIP لمشروع أندرويد وابنِه باستخدام GitHub Actions</string>
+    <string name="add_project">إضافة مشروع</string>
+    <string name="search_projects">ابحث في المشاريع…</string>
+    
+    <!-- GitHub -->
+    <string name="github_connect">ربط GitHub</string>
+    <string name="github_token_hint">Personal Access Token (repo + workflow)</string>
+    <string name="github_verify">تحقق وحفظ</string>
+    <string name="github_connected">متصل كـ %1$s</string>
+    <string name="github_disconnect">فصل الحساب</string>
+    <string name="github_invalid_token">التوكن غير صالح أو الصلاحيات ناقصة (مطلوب repo + workflow)</string>
+    <string name="github_select_repo">اختر المستودع</string>
+    <string name="github_select_branch">اختر الفرع</string>
+    
+    <!-- Build -->
+    <string name="start_build">بدء البناء</string>
+    <string name="cancel_build">إلغاء البناء</string>
+    <string name="build_queued">في الانتظار</string>
+    <string name="build_in_progress">قيد التشغيل</string>
+    <string name="build_success">نجح</string>
+    <string name="build_failure">فشل</string>
+    <string name="build_cancelled">ملغى</string>
+    <string name="view_logs">عرض السجل</string>
+    <string name="download_apk">تحميل APK</string>
+    <string name="share_apk">مشاركة APK</string>
+    <string name="ai_heal">إصلاح بالذكاء الاصطناعي</string>
+    
+    <!-- Settings -->
+    <string name="settings">الإعدادات</string>
+    <string name="language">اللغة</string>
+    <string name="language_arabic">العربية</string>
+    <string name="language_english">English</string>
+    <string name="security">الأمان</string>
+    <string name="app_lock">قفل التطبيق</string>
+    <string name="biometric">بصمة / رقم سري</string>
+    <string name="privacy_mode">وضع الخصوصية القصوى</string>
+    <string name="clear_sensitive">مسح جميع البيانات الحساسة</string>
+    <string name="ai_settings">مزود الذكاء الاصطناعي</string>
+    <string name="ai_api_key">مفتاح API للذكاء الاصطناعي</string>
+    <string name="ai_provider_url">رابط المزود</string>
+    
+    <!-- Common -->
+    <string name="loading">جاري التحميل…</string>
+    <string name="error">خطأ</string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="confirm">تأكيد</string>
+    <string name="cancel">إلغاء</string>
+    <string name="save">حفظ</string>
+    <string name="delete">حذف</string>
+    <string name="success">نجاح</string>
+    <string name="copy">نسخ</string>
+    <string name="search">بحث</string>
+    <string name="duration">المدة</string>
+    <string name="file_size">الحجم</string>
+    <string name="uploaded_at">وقت الرفع</string>
+    <string name="last_build">آخر بناء</string>
+    
+    <!-- Security messages -->
+    <string name="lock_title">التطبيق مقفل</string>
+    <string name="lock_subtitle">قم بالمصادقة للمتابعة</string>
+    <string name="clear_data_confirm">سيتم حذف جميع التوكنات وبيانات المشاريع والبيانات الحساسة نهائيًا. هل تريد المتابعة؟</string>
+    <string name="token_expired">انتهت صلاحية توكن GitHub. يرجى إعادة الربط.</string>
+</resources>
